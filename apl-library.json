@@ -1,20 +1,20 @@
 {
-  "name": "aegislog",
-  "package": "aegislog",
-  "version": "1.0.0",
-  "title": "مكتبة aegislog — مكتبة aegislog للغة APL للغة APL",
-  "description": "مكتبة aegislog للغة APL. كلمات عربية للغة APL تلف حزمة aegislog.",
-  "entry": "aegislog_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aegislog"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aegislog"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aegislog"
+ "name": "aegislog",
+ "package": "aegislog",
+ "version": "1.0.0",
+ "title": "مكتبة aegislog للغة APL",
+ "description": "مكتبة aegislog للغة APL. كلمات عربية للغة APL تلف حزمة aegislog.",
+ "entry": "aegislog_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aegislog"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aegislog"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aegislog"
 }
